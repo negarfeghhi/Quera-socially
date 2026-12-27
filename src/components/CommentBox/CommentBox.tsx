@@ -22,9 +22,10 @@ const CommentBox = () => {
       </div>
       <div className="w-full flex gap-2 items-start mt-5">
         <div className="w-10 h-10 rounded-full hover:bg-red-700 shrink-0">
-          <img src={avatar} className="rounded-full" />
+          <img src={avatar} alt="" className="rounded-full" />
         </div>
         <textarea
+          aria-label="Write a comment"
           placeholder="Write a comment..."
           className="border resize-none p-2 pb-14 w-full rounded border-[#E5E5E5]"
           value={comment}

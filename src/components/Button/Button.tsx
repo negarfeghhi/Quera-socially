@@ -18,7 +18,7 @@ const Button: React.FC<ButtonProps> = ({
       type={type}
       onClick={onClick}
       disabled={disabled}
-      className={`py-2 px-4 rounded-md text-white bg-black disabled:opacity-50 disabled:cursor-not-allowed${className}`}
+      className={`py-2 px-4 rounded-md text-white bg-black disabled:opacity-50 disabled:cursor-not-allowed ${className}`}
     >
       {children}
     </button>

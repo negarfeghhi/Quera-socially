@@ -6,7 +6,7 @@ import { useState } from "react";
 
 const Post = ({ post }: { post: PostType }) => {
   const [showComment, setShowComment] = useState(false);
-  const [likesCount, setLikesCount] = useState(0);
+  const [likesCount, setLikesCount] = useState(post.likes);
   const [liked, setLiked] = useState(false);
 
   const handleLike = () => {
@@ -24,7 +24,7 @@ const Post = ({ post }: { post: PostType }) => {
           {post.avatarUrl ? (
             <img
               src={post.avatarUrl}
-              alt="avatar"
+              alt={post.username}
               className="w-full h-full object-cover"
             />
           ) : (
@@ -42,7 +42,7 @@ const Post = ({ post }: { post: PostType }) => {
         {post.imageUrl && (
           <img
             src={post.imageUrl}
-            // alt="post attachment"
+            alt=""
             className="mt-3 rounded-xl object-cover"
           />
         )}
@@ -52,16 +52,20 @@ const Post = ({ post }: { post: PostType }) => {
       <div className="flex gap-6 mt-4 text-gray-600">
         <button
           onClick={handleLike}
+          aria-label={liked ? "Unlike post" : "Like post"}
+          aria-pressed={liked}
           className="flex items-center gap-2 hover:text-black cursor-pointer"
         >
-          <span className={likesCount ? "text-red-800" : "text-gray-400"}>
+          <span className={liked ? "text-red-800" : "text-gray-400"}>
             <FaHeart />
           </span>
-          <span className={likesCount ? "text-red-800" : "text-gray-400"}>{likesCount}</span>
+          <span className={liked ? "text-red-800" : "text-gray-400"}>{likesCount}</span>
         </button>
 
         <button
           onClick={() => setShowComment(!showComment)}
+          aria-label="Toggle comments"
+          aria-expanded={showComment}
           className="flex items-center gap-2 bg-white p-2 z-50 rounded-md hover:bg-green-400 cursor-pointer"
         >
           <span>
