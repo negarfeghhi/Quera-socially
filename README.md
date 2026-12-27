@@ -1,6 +1,6 @@
 # Socially
 
-The front end of a small social network, built as a team project for the Quera bootcamp. This is a work in progress.
+The front end of a small social network, built by a team of five as a course project at Quera. This is a work in progress.
 
 ## What works
 
@@ -24,6 +24,6 @@ Other scripts: `npm run build`, `npm run lint`, `npm run preview`.
 
 ## Team
 
-Built by Negar Feghhi, Fatemeh, Nahid and Mohammadreza Kashani. We worked on feature branches and merged through pull requests.
+Contributors include Negar Feghhi (team lead), Fatemeh, Nahid and Mohammadreza Kashani. We worked on feature branches and merged through pull requests.
 
-My part: project setup, the reusable modal and edit-profile dialog, notifications, and the API client.
+I led the team. My part of the code: project setup, the reusable modal and edit-profile dialog, notifications, and the API client.
